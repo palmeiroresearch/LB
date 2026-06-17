@@ -24,6 +24,10 @@ function openMenu() {
   _menuScrollY = window.scrollY;
   toggle.classList.add('open');
   navLinks.classList.add('open');
+  /* backdrop-filter on the navbar turns it into the containing block for
+     fixed-position children, which would shrink the overlay to the navbar.
+     Neutralise it while the menu is open so the overlay fills the viewport. */
+  navbar.classList.add('nav-open');
   toggle.setAttribute('aria-expanded', 'true');
   document.body.style.position   = 'fixed';
   document.body.style.top        = `-${_menuScrollY}px`;
@@ -34,6 +38,7 @@ function openMenu() {
 function closeMenu() {
   toggle.classList.remove('open');
   navLinks.classList.remove('open');
+  navbar.classList.remove('nav-open');
   toggle.setAttribute('aria-expanded', 'false');
   document.body.style.position  = '';
   document.body.style.top       = '';
@@ -53,6 +58,7 @@ navLinks.querySelectorAll('.nav-link').forEach(link => {
 /* ─── SCROLL PROGRESS BAR ─── */
 function updateScrollProgress() {
   const el  = document.getElementById('scrollProgress');
+  if (!el) return;
   const max = document.documentElement.scrollHeight - window.innerHeight;
   el.style.width = `${(window.scrollY / max) * 100}%`;
 }
