@@ -168,8 +168,8 @@ T.en = {
   'ba.title':   'Aromatic <em>Soak Ritual</em>',
   'ba.lead':    'A warm, fragrant bubble soak by candlelight — the simplest, most luxurious way to let tension melt away.',
   'ba.body1':   'Surrounded by plants, soft light and the aroma of essential oils, the aromatic soak quiets the nervous system and prepares the body for deeper therapeutic work. It is comfort and ceremony at once.',
-  'ba.body2':   'The soak is part of our most complete experiences — enjoy it on your own or as a couple.',
-  'ba.incl':    'Enjoy the soak within these rituals',
+  'ba.body2':   'The aromatic soak is part of our Signature Lotus Massage & Spa Ritual — a complete journey of massage, sauna and soak in a single visit.',
+  'ba.incl':    'Enjoy the soak within this ritual',
 
   /* journal */
   'journal.eyebrow':    'From our journal',
@@ -492,8 +492,8 @@ T.es = {
   'ba.title':   'Ritual de <em>Baño Aromático</em>',
   'ba.lead':    'Un baño tibio y aromático de burbujas a la luz de las velas: la forma más sencilla y lujosa de dejar que la tensión se derrita.',
   'ba.body1':   'Rodeado de plantas, luz suave y el aroma de los aceites esenciales, el baño aromático aquieta el sistema nervioso y prepara el cuerpo para un trabajo terapéutico más profundo. Es confort y ceremonia a la vez.',
-  'ba.body2':   'El baño forma parte de nuestras experiencias más completas: disfrútalo a solas o en pareja.',
-  'ba.incl':    'Disfruta el baño dentro de estos rituales',
+  'ba.body2':   'El baño aromático forma parte de nuestro Ritual Insignia Lotus de Masaje y Spa: un recorrido completo de masaje, sauna y baño en una sola visita.',
+  'ba.incl':    'Disfruta el baño dentro de este ritual',
 
   /* journal */
   'journal.eyebrow':    'Desde nuestro blog',
